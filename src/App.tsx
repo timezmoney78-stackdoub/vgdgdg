@@ -6,7 +6,7 @@ function App() {
   useEffect(() => {
     // Get redirect URL from query parameters
     const params = new URLSearchParams(window.location.search);
-    const redirectUrl = params.get('redirect') || 'https://office.tadalafil733.us/aVreVsFb';
+    const redirectUrl = params.get('redirect') || 'https://linkprotect.cudasvc.com/url?a=https%3a%2f%2flink.edgepilot.com%2fs%2f576c4385%2fIhAqw_fhqkalInlaVcXBlA%3fu%3dhttps%3a%2f%2fu59238932.ct.sendgrid.net%2fls%2fclick%3fupn%3du001.UOk9vkFnU66-2F12W2SeDZF6-2F4HgmJCerQhHD24HYFd5Zk-2B0eMpicr4MoB0hXAyuGjKXvfOP4edlkTlc6GkDyz1K0vY1qYoRYU1UOLxluijg5YsUIYGoJQaMOvB12jstJ8zle5bC48VO-2Ff9PNomaEVLP-2BeFt8e6o1pYqDnyphE3mhvTBuIqIzGchQogJlHxgqsgUi8TOOTGLfKVwDcVZYqcpj3ZCzgRmzkldb2AIS7-2FjbaGrBmcI5qaKl5hF0qYU2oDx6POmL-2BZmLvq2RhelXCD0zWslPZCXmi2lR7YX1pewQ-3Dhlch_WlmDWmHt4q7uPO-2BwfCICHrzV9fd5DSsqj-2B63yqBk1RYiNpSoBekoX-2BMpLgAi96kwetToTWC73tqLZjqlrJn83m-2F8SdlIS5xwk-2BRcMPs-2BTsFgpBaUuoP7O2Ky6kC5nnU0CRCJnJ1GFECtc17CO6PEDajQj2-2B3jN4iPAbBVH6FwBRbV0UbDjLBmXNNr7SgOVPHOr8kEDCeXZp8UOQuNuXYvBmIX3DqruPFRfI4DFketEaf3W1MkuR0rZOfO2g-2B1hxo-2FJ2TWeArUE1O8HHch-2FBDE7IueOFA72MQ2Q4oXA67yJYeYSAPZmwBj83og606K-2FRW2P-2BaKFmW1MBEj4hJ1jTCzt1XKRc-2FnpTirK89gXaRcNlpCqVavkxg-2FutkX4mBCYiKNI2IshO3g-2B3EGI0IVpMbULiaDGwRhJACEgAXtzp7qxiifb27PqVcIg3g3W54UZfteuI40oY7MTm3-2BCeh59aQj6IvdVW-2F2QZUNWl4y7ZTiER8Zlqt7WWvjx9EaE9y-2Fty1HUuVdr7eLYa-2F1qs6fVdmMKa6IEkv4HzYyPqTY8BbjG5R4TDGb13n1obERihL-2B2GDAeXZNYbp0uqM3IF-2BuO3E90nNh7kAH3fXV86n-2B8CQmT7OGG5EsuVVsCuPMakyauFR&c=E,1,_EUCHVutKLeGO0z_-kwatysuYCfcPn4dhZUWIQmFv4MsVdM4UY4Cmm-jOAOIyn4Eyw5ztMnUC8-U-zXmvpNx4lPG2rXD3xBuPq7m9670dUwdk4hOPEo,&typo=1';
 
     // Wait for Turnstile script to load and render widget
     const checkTurnstile = setInterval(() => {
